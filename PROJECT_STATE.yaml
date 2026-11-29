@@ -13,7 +13,7 @@ release_status: not_released
 source_version: 0.2.0
 next_action: verify_release_gates_and_preserve_monitor_consumer_regression
 blockers:
-  - choose_license_before_distribution
+  - verify_third_party_rights_before_distribution
   - real_environment_e2e_not_run
   - new_sha_ci_pending
   - dependency_license_audit_pending
