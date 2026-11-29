@@ -35,7 +35,7 @@ with RosClient() as ros:
 
 Domyślnie klient jest tylko do odczytu. Publikacja, usługi i akcje wymagają allow_writes=True. Zobacz kontrakt API w sprawie timeoutów i dostarczenia wiadomości. Callbacki wykonywane są podczas jawnego `spin_once` lub `spin`. Klient jest obsługiwany z jednego wątku; zamknięcie w callbacku jest odroczone do końca spin. Bez podania typu wymagany jest jednoznacznie wykryty topic; odkrywanie grafu DDS jest asynchroniczne.
 
-Dokumentacja: [instalacja](docs/installation.md), [API](docs/contracts.md), [architektura](ARCHITECTURE.md), [plan](docs/roadmap.md), [testy](docs/testing.md). Licencja i wydanie pozostają niezatwierdzone.
+Dokumentacja: [instalacja](docs/installation.md), [API](docs/contracts.md), [architektura](ARCHITECTURE.md), [plan](docs/roadmap.md), [testy](docs/testing.md). Kod własny: Apache-2.0. Wydanie oraz audyt zależności pozostają odrębnymi bramkami.
 
 
 ## Dodatkowe funkcje

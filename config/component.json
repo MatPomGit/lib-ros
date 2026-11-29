@@ -7,7 +7,7 @@
   "version": "0.2.0",
   "release_status": "development",
   "owner": "MatPomGit",
-  "license_spdx": "UNDECIDED",
+  "license_spdx": "Apache-2.0",
   "language": "Python",
   "distribution_kind": "python",
   "package_identifier": "lib_ros",
