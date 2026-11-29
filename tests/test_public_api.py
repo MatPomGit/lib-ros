@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class PublicApiTests(unittest.TestCase):
     def test_exact_exports_and_version(self):
-        contract = json.loads((ROOT / "contracts/api.json").read_text())
+        contract = json.loads((ROOT / "config/api.json").read_text())
         declared = {name.split(".")[-1] for name in contract["public_entrypoints"]}
         self.assertEqual(declared, set(lib_ros.__all__))
         for name in declared:
