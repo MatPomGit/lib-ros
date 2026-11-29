@@ -1,6 +1,6 @@
 # Kontrakt API 0.2.0
 
-Eksperymentalne API Python; publiczne symbole rejestruje [contracts/api.json](../contracts/api.json).
+Eksperymentalne API Python; publiczne symbole rejestruje [config/api.json](../config/api.json).
 
 | Metoda | Semantyka |
 | --- | --- |
