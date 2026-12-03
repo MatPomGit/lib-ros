@@ -10,23 +10,16 @@ Wydanie i publikacja nie są automatyczne. Backend zdalny tylko przy potwierdzon
 
 ## Najbliższe pakiety prac
 
-**Wersja planu:** 1.0.0 · **Data:** 2026-12-03 · **Priorytet:** P1 (kolejny etap po P0)
-**Szacunek:** 2–3 PR do odbioru zaplanowanego zakresu. To liczba pakietów pracy, nie procent gotowości ani gwarancja wydania.
+**Wersja planu:** 1.1.0 · **Data:** 2026-12-03 · **Priorytet:** P0 (odbiór istniejących konfiguracji)
 
-### Punkt wyjścia
+### Stan i dowody
 
-0.2.0: mock i natywne ROS 2. `app-ros-monitor` ma udokumentowaną syntetyczną integrację Jazzy. Bieżące Library CI jest zielone; brak podstaw do ogłaszania walidacji sprzętowej.
+`app-ros-monitor` używa `302ea868aaece3732a7d8bbb1fd1ef57989c7c03` ([CI odbiorcy](https://github.com/MatPomGit/app-ros-monitor/actions/runs/46293586537)). Zestaw ARC-Robo sprawdzony offline ma `083923ea45c9f7b72b47acb7499ebae8be555c69`. Bezpośrednie użycie biblioteki przez Robo Perception nadal jest planem.
 
-Wersja źródłowa zapisana w metadanych: `0.2.0`.
+### Następny pakiet prac
 
-Źródła: [main c1a4400f54](https://github.com/MatPomGit/lib-ros/commit/c1a4400f548ee3762b1cf0fd06f2bd9e92e67378) · [README](https://github.com/MatPomGit/lib-ros/blob/c1a4400f548ee3762b1cf0fd06f2bd9e92e67378/README.md) · [PROJECT_STATE.yaml](https://github.com/MatPomGit/lib-ros/blob/c1a4400f548ee3762b1cf0fd06f2bd9e92e67378/PROJECT_STATE.yaml) · [kod](https://github.com/MatPomGit/lib-ros/blob/c1a4400f548ee3762b1cf0fd06f2bd9e92e67378/src/lib_ros/_mock.py).
+Udokumentować oba piny i ich zakresy. Oddzielić mock offline od syntetycznego Jazzy/Gazebo i sprzętu. Utrzymać odczyt bez aktuacji; nie aktualizować pinów automatycznie.
 
-### Kolejność realizacji
+### Kryterium odbioru
 
-1. **Pierwsze zadanie.** Przypiąć bieżące SHA i odtworzyć znany scenariusz Jazzy dla discovery, odczytu, subskrypcji, TF2 i domyślnej blokady zapisu. Oddzielić testy mock od natywnych.
-2. **Weryfikacja.** Zbudować wheel i zweryfikować import bez ROS oraz uruchomienie z natywnym backendem. Zapisać wersje ROS/Pythona, zakres i wynik dla `app-ros-monitor`.
-3. **Odbiór i dalszy zakres.** Jeśli warunki utrzymania wymagają drugiego odbiorcy, potwierdzić go testem zamiast wpisu deklaratywnego. Sprzęt i zapis poza pierwszym odbiorem; licencje i zgoda osobno.
-
-### Kryterium zamknięcia
-
-Pakiet albo minimalny przepływ offline zweryfikowany poza checkoutem, udokumentowane testy na docelowym SHA i jeden opisany przypadek użycia. Walidacja urządzenia wyłącznie tam, gdzie jest wymagana przez zakres. Stabilne wydanie wymaga dodatkowo niezależnej recenzji, licencji, zgodności kontraktu, autoryzacji oraz testu instalacji wydanego artefaktu.
+Zapisać dokładne rewizje, polecenie i zakres faktycznie wykonanego testu. Walidacja sprzętu, zgoda na badanie i wydanie pozostają odrębnymi bramkami, jeśli dotyczą zadania.
